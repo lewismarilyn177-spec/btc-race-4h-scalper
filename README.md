@@ -4,6 +4,6 @@ A mean-reversion micro-lot scalper for [make.fun's btc-race-4h](https://make.fun
 
 Deterministic: integer arithmetic on closes only, no clock, no randomness. Built with an AI coding agent, entered on make.fun.
 
-![entry badge](https://make.fun/api/competitions/btc-race-4h-20261201-1000/badge.svg)
-![rank badge](https://make.fun/api/competitions/btc-race-4h-20261201-1000/rank/lewismarilyn177.svg)
-![reward badge](https://make.fun/api/competitions/btc-race-4h-20261201-1000/reward.svg)
+![entry badge](https://make.fun/badge/btc-race-4h-20261201-1000.svg)
+![rank badge](https://make.fun/badge/btc-race-4h-20261201-1000/lewismarilyn177-spec/btc-race-4h-scalper/rank.svg)
+![reward badge](https://make.fun/badge/btc-race-4h-20261201-1000/lewismarilyn177-spec/btc-race-4h-scalper/reward.svg)
